@@ -1,13 +1,25 @@
-<h1 align="center">Hi 👋, I'm rel!</h1>
-<h3 align="center">Someone that fell in this realm-</h3>
+<div align="center">
 
-![GIF](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHRoOTN2dW53aXdpaTE5b3BoNXg0ZWs5dXBxcjN3aTIzbnFicnVmOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/tHIRLHtNwxpjIFqPdV/giphy.gif))
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=arelardya&label=Profile%20views&color=0e75b6&style=flat" alt="arelardya" /> </p>
+# Hi, I'm Farrel Ardya Ghalyndra
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/farrelardya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="farrelardya" height="30" width="40" /></a>
+**Telecommunication Engineering @ [Telkom University](https://telkomuniversity.ac.id) · Indonesia**  
+Building full-stack web apps, containerized APIs, and automated CI/CD workflows.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-farrelardya-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/farrelardya)
+[![Email](https://img.shields.io/badge/Email-farrelardyag%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:farrelardyag@gmail.com)
+[![SRE Telkom University](https://img.shields.io/badge/Org-SRE%20Telkom%20University-10B981?style=flat-square)](https://github.com/sretelu)
+
+</div>
+
+---
+
+### What I Build
+- **Full-Stack Web:** TypeScript, Next.js, React, Laravel/Blade, Tailwind CSS
+- **Cloud, Infra & CI/CD:** Docker, Docker Compose, Jenkins, Nginx, Cloudflare Workers & D1
+- **Backend & Data:** Python REST APIs, PostgreSQL (Drizzle/Neon), SQLite, Jupyter/ML exploration
+- **Campus & Lab Involvement:** [SRE Telkom University (`@sretelu`)](https://github.com/sretelu) · [MBC Lab](https://github.com/mbc-laboratory) · [Daskom Lab](https://github.com/Daskom-Lab)
+
+### Tech Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,python,php,laravel,docker,jenkins,nginx,cloudflare,postgres,linux,figma" alt="Tech Stack" />
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>

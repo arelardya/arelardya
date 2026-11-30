@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./banner.svg" alt="arelardya — Full-Stack and Researcher" width="100%" />
+  <img src="./hero-banner.png" alt="Hi, I'm Farrel — Full-Stack & Researcher" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readmes.pages.dev/text/say/Telkom%20University%20%C2%B7%20Indonesia/typing/size-20" alt="Telkom University · Indonesia" />
+  <img src="https://readmes.pages.dev/text/say/Telkom%20University%20%C2%B7%20Portfolio%20Incoming/typing/size-18" alt="Telkom University · Portfolio Incoming" />
 </p>
 
 <p align="center">
@@ -14,25 +14,27 @@
   <a href="https://github.com/sretelu">@sretelu</a>
 </p>
 
-<br />
-
-<img align="right" width="290" alt="coding" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" />
-
-### `whoami`
-
-- **Farrel Ardya Ghalyndra** — Telecommunication Engineering @ **Telkom University**
-- Building full-stack web apps, Go/Python services, and CI/CD infrastructure
-- Active across [**SRE Telkom University**](https://github.com/sretelu), [**MBC Lab**](https://github.com/mbc-laboratory), and [**Daskom Lab**](https://github.com/Daskom-Lab)
-- Currently working on `ta-dashboard-v2` (Capstone), microservices at **Litrix-Co**, and my upcoming **portfolio website**
-
-<br clear="right" />
-
----
-
-<p align="left">
-  <img src="https://readmes.pages.dev/text/tech-stack/fade/size-22" alt="Tech Stack" />
+<p align="center">
+  I'm a <b>Telecommunication Engineering</b> student at <b>Telkom University</b> 🎓 who loves turning curious ideas into working systems 💡. I enjoy jumping across domains — building full-stack apps with <b>Next.js & TypeScript</b>, backend services in <b>Go & Python</b>, and containerized <b>Docker / Jenkins</b> pipelines ✨. Outside of shipping code, I love collaborating and helping peers level up through <b>SRE Telkom University</b>, <b>MBC Lab</b>, and <b>Daskom Lab</b> 💻. Right now, I'm focused on edge AI tools, Capstone platforms, and building my portfolio website 🚀.
 </p>
 
-<p align="left">
+<br />
+
+<h2 align="center">Technology Stack <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="38" alt="coding" /></h2>
+
+<p align="center">
   <img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,go,python,php,laravel,docker,jenkins,nginx,cloudflare,postgres,linux,figma" alt="Tech Stack Icons" />
+</p>
+
+<br />
+
+<h2 align="center">My GitHub Stats ⚡</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=arelardya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arelardya&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=arelardya&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
 </p>

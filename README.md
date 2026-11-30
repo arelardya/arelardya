@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="arelardya — Full-Stack & Researcher" width="100%" />
+  <img src="./banner.svg" alt="arelardya — Full-Stack and Researcher" width="100%" />
 </p>
 
 <p align="center">
@@ -7,10 +7,11 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/farrelardya"><img src="https://img.shields.io/badge/LinkedIn-farrelardya-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:farrelardyag@gmail.com"><img src="https://img.shields.io/badge/Email-farrelardyag%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/sretelu"><img src="https://img.shields.io/badge/Org-%40sretelu-10B981?style=flat-square" alt="SRE Telkom University" /></a>
-  <img src="https://komarev.com/ghpvc/?username=arelardya&label=Views&color=38bdf8&style=flat-square" alt="Profile views" />
+  <a href="https://linkedin.com/in/farrelardya">LinkedIn</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:farrelardyag@gmail.com">farrelardyag@gmail.com</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/sretelu">@sretelu</a>
 </p>
 
 <br />
